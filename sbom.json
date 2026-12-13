@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T01:52:46Z",
+  "generated": "2026-12-13T23:36:59Z",
   "image": "materialcraft",
   "tags": {
     "latest-amd64": {
       "app_version": "0.5.0",
       "arch": "amd64",
-      "generated": "2026-12-11T01:52:10Z",
+      "generated": "2026-12-13T23:36:25Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -273,7 +273,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.8_5,3"
+            "version": "1.30.8_6,3"
           },
           {
             "licenses": [
