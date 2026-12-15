@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T03:44:47Z",
+  "generated": "2026-12-15T18:44:58Z",
   "image": "materialcraft",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.5.0",
       "arch": "aarch64",
-      "generated": "2026-12-14T03:43:54Z",
+      "generated": "2026-12-15T18:43:54Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
