@@ -3,7 +3,7 @@ name: materialcraft
 x-daemonless:
   title: "MaterialCraft"
   icon: ":material-graph-outline:"
-  category: "Photos & Media"
+  category: "Media & Photos"
   description: "Open-source procedural materials in Rust: build tileable PBR materials in a node graph and export the maps for any engine, served as a WebAssembly web app on FreeBSD."
   upstream_url: "https://github.com/storytold/materialcraft"
   web_url: "https://getartcraft.com/apps/materialcraft"
